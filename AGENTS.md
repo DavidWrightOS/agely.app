@@ -2,9 +2,9 @@
 
 ## Agely task intake
 
-Start named work only from a direct human request naming the GitHub issue in an Agely chat. Reuse the responsible owner or use the requesting chat when eligible. To Do reports admitted work waiting for capacity or a prerequisite. Moving a card to To Do does not start work. Returning active work to Backlog requests a safe stop while preserving its owner, work, approvals and resources. Re-admission does not remove an independent hold. Ideas and independent discoveries remain in Backlog.
+Start from the person’s direct Agely change request. Verify the original native message, keep it in ignored local storage, and capture the requested outcome in the matching GitHub task or create a task for distinct work. An issue number is optional. Reuse the responsible chat or continue in the requesting chat when eligible. To Do reports admitted work waiting for capacity or a prerequisite. A move to Backlog requests a safe stop while preserving existing work, ownership and controls. Re-admission preserves independent holds. Questions, suggestions and independent discoveries can remain in Backlog.
 
-A direct request can start intake for planning or guidance. Under the approved mechanical-work policy, a clearly specified mechanical fix may proceed directly to a managed implementation owner without a separate planning review. Freeze its task-specific scope and authority first. Unresolved design or behavior decisions, schema changes, privacy changes and release actions require the normal review and approval route. Verified completion and evidenced cancellation are reported separately as Completed and Won’t Do.
+A request to make a change authorizes its outcome. Start substantive review in Default mode after verifying protected read-only access to shared source. Ask only for unresolved decisions that need the person’s direction. Freeze the settled plan with the original request and start the same managed handoff after the final required answer or immediately when no answer is needed. Preserve the original native tool, account, publication and specialized approval controls.
 
 Verified completion and other eligibility changes must leave durable scheduling events. Reconcile affected dependents, preserve phase-specific prerequisites, reserve before dispatch and verify actual restart or the precise remaining wait. Delivery, an idle chat and a completed native turn do not establish task completion.
 
@@ -14,7 +14,7 @@ Preserve original action identity, confirmation time and native permission contr
 
 - In active schema-2 `task-owned` mode, actionable Agely requests stay with their task session. Resolve the primary checkout through Git's absolute common directory and worktree inventory, then read the local ignored `Docs/Development/PlanArchive/ProjectCoordinator/registry.json`. Follow the shared task workflow guide (`Docs/Development/project-coordination.md` in the Agely App checkout listed in the registry) and typed helpers; require matching repository generations, workflow epoch, actual actor identity and retained human authority before typed mutations.
 - After explicit admission, validate relevance, duplicates, scope and phase-specific dependencies. Product expansion requires acceptance. Retain the exact chat request and native identity for intake. For safe Backlog withdrawal, reconcile the latest native event and verified attribution against known agent writes. Reuse existing task actors and retain actual source references locally.
-- Keep three occupied planning reviews, including drafts, unanswered required questions and final approval waits. Actual Plan mode gates substantive review; enabling it needs no redundant readiness approval. Preserve development/copy decisions, closing guidance review and final consolidated complete-plan approval before a fresh implementation chat.
+- Keep three occupied reviews, including drafts and unanswered required questions. Follow the request intake and Default-mode review protocol in `Docs/Development/task-ownership-protocol.md` in the Agely App checkout. Preserve the original review and approval records for existing assignments.
 - Use Manage Agely on demand for interrupted handoffs and follow the On-demand recovery section of `Docs/Development/native-recovery.md` in the Agely App checkout. Task 64 retired the browser timer and superseded Task 44’s GitHub-triggered intake test.
 - Run one finite scheduling pass after an observed task event or explicit reconciliation. A pass may dispatch an approved implementation and refill planning. No implementation-count cap applies; source overlap, phase dependencies and real resource ownership determine serialization. Reserve before native calls, record stable dispatch intent and verify actual preparation/start. Reconcile uncertain delivery before retrying.
 - Revalidate current scope, assumptions, instructions, dependencies, resources and GitHub issue plus Project state at every start/resume. Elapsed time alone does not expire unchanged approval. Preserve explicit holds, human-supplied resume conditions, task-specific restrictions and original automatic-review rejection controls; never use migration or standing planning to bypass them.
@@ -27,7 +27,7 @@ Preserve original action identity, confirmation time and native permission contr
 
 ## Planning handoff
 
-Use `$save-plan` to save a finalized plan and `$execute-plan` in a fresh chat to implement it; turn off Plan mode before either.
+Freeze settled scope using the shared task-owned handoff before implementation. Use `$execute-plan` in the assigned implementation chat in Default mode. Begin a dependent Website phase after verified App integration and bind its own immutable assignment.
 
 ## Git history and commit workflow
 
